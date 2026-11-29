@@ -4,20 +4,27 @@
 <section class="hero" style="padding-bottom:24px"><h1>Privacy Policy</h1><p class="lead">Last updated: November 29, 2026</p></section>
 <p>Energy Engines is built and run by Tal Efrati, an independent developer. This page explains what data the app uses and what happens to it.</p>
 <h2>Data the app reads</h2>
-<ul><li>Workouts from your watch: type, start and end time, duration, distance and heart rate. Today these come from Android Health Connect. In a later version, with your explicit permission, they will come from your Garmin Connect account through Garmin's official developer program.</li>
+<ul><li>Health data from your phone, read only and only after you allow it: workouts (type, start and end time, duration, distance, calories, steps), heart rate, resting heart rate, heart rate variability, weight and sleep. Today these come from Android Health Connect or Apple Health, where apps such as Garmin Connect store them. The app never writes data back.</li>
 <li>Information you enter: your onboarding baseline, workouts you type in, and test results.</li>
 <li>Photos or screenshots of workout plans, only when you choose to use the photo feature.</li></ul>
 <h2>Where it is processed</h2>
-<ul><li>Scores and charts are calculated on your phone.</li>
-<li>If you use the photo feature, the image is sent through a small proxy server on Cloudflare to Google's Gemini AI service, which reads the workout text. The proxy only passes the request on and does not store the content. It keeps a usage counter to apply daily limits.</li>
-<li>Garmin workout and heart rate data is not sent to the AI service.</li>
-<li>If you connect Garmin Connect, Garmin sends your new workouts to our server so the app can receive them. You can disconnect at any time in the app or in your Garmin account.</li></ul>
+<ul><li>Scores and charts are calculated on your phone. Your health data, workouts and scores are not sent to our server or to any AI service.</li>
+<li>If you use the photo feature, the image is sent through a small proxy server on Cloudflare to Google's Gemini AI service, which reads the workout text. Only the image, its file type and a random install ID are sent; no health data is added. The proxy only passes the request on and does not store the image. It keeps a daily usage counter per install ID, deleted after 48 hours, and logs the random install ID and the model used, for troubleshooting. The install ID is not linked to your name or your health data.</li>
+<li>Planned, not built yet: a direct connection to your Garmin Connect account through Garmin's official developer program. It will only start with your explicit permission, and we will update this policy before it is released.</li></ul>
+<h2>AI and your consent</h2>
+<p>The photo feature uses AI (Google Gemini). Before the first photo is sent, the app shows what is sent and asks for your consent. If you decline, nothing is sent and you can type the workout in. You can withdraw consent at any time in the app's Profile tab, under AI. On Google's free tier, Google may use the content you send to improve its products, and a person may review it, so please do not send photos showing people, names or medical information.</p>
+<h2>Third parties</h2>
+<ul><li>Cloudflare (Workers and KV): runs the proxy server and the usage counter.</li>
+<li>Google Gemini: reads workout photos you choose to send.</li>
+<li>Google Fonts: the app downloads its font when it runs. Google receives your IP address only.</li>
+<li>Google (Android Health Connect, Google Play) and Apple (Apple Health, TestFlight, App Store): the platforms the app runs on and reads health data from, under their own terms.</li>
+<li>GitHub Pages: hosts this website only. No app data goes there.</li></ul>
 <h2>What we do not do</h2>
-<ul><li>We do not sell your data.</li><li>We do not share it for advertising.</li><li>We do not use it to train AI models.</li></ul>
+<ul><li>We do not sell your data.</li><li>We do not share it for advertising.</li><li>We do not use your data, Garmin data or anything derived from it to train, evaluate or improve AI models.</li></ul>
 <h2>How long we keep it</h2>
-<p>Your workouts and scores stay on your phone until you delete them or uninstall the app. Any workout data our server receives from Garmin is kept only as long as needed to deliver it to your app, then deleted. Photos are not kept by us after the request finishes. Google may handle photos under its own terms for the Gemini service.</p>
+<p>Your workouts and scores are stored on your phone until you delete them or uninstall the app. They may be included in your phone's own backup (Google or iCloud), under your account; we never receive that backup. On Android, photos you attach are kept out of the backup. We do not keep photos after the request finishes. Google may handle photos under its own terms for the Gemini service.</p>
 <h2>Your choices and deletion</h2>
-<p>You can delete workouts in the app, uninstall it to remove local data, and revoke access to Health Connect or Garmin Connect at any time. To ask us to delete any data held on our server, email talefrati2003@gmail.com. We will act on it within 30 days.</p>
+<p>You can see and edit your data in the app, and delete workouts you entered yourself. Workouts from your watch are managed in Health Connect or Apple Health, where you can delete them or revoke the app's access at any time. To remove all data, uninstall the app and remove it from your phone's backup. Exporting your data from the app is not available yet. To ask us to delete the usage counter or logs linked to your install ID, email talefrati2003@gmail.com. We will act on it within 30 days.</p>
 <h2>Estimates, not medical advice</h2>
 <p>Scores and ranges are estimates and are not medical advice or a diagnosis.</p>
 <h2>Children</h2>
